@@ -1,5 +1,5 @@
 /**
- * Collection paths: "My Library/Classes/2026-B/RD - POGO 801".
+ * Collection paths: "My Library/Classes/2026-B/RD-POGO-801".
  * A "/" inside a name becomes "∕" (U+2215) so the path always splits back
  * into the right segments.
  */

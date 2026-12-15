@@ -8,7 +8,7 @@
 [![CodeQL](https://github.com/jsglazer/activitywatcher-sender/actions/workflows/codeql.yml/badge.svg)](https://github.com/jsglazer/activitywatcher-sender/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/jsglazer/activitywatcher-sender/badge)](https://securityscorecards.dev/viewer/?uri=github.com/jsglazer/activitywatcher-sender)
 
-A Zotero 7–10 plugin that tells your local [ActivityWatch](https://activitywatch.net) server what you are doing in Zotero, so your time in Zotero can be reported **by collection** — e.g. `My Library/Classes/2026-B/RD - POGO 801`.
+A Zotero 7–10 plugin that tells your local [ActivityWatch](https://activitywatch.net) server what you are doing in Zotero, so your time in Zotero can be reported **by collection** — e.g. `My Library/Classes/2026-B/RD-POGO-801`.
 
 ActivityWatch's window watcher only sees Zotero's window title, which shows a collection's leaf name in the library view and only the PDF file name (or "title - authors - year") in a reader tab — never the collection. This plugin fills that gap. It was built to feed the class-tracking dashboards in [activity-watch](https://github.com/jsglazer/activity-watch).
 
@@ -22,7 +22,7 @@ Every 15 seconds, and immediately when you switch tabs or collections, the plugi
 | ------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
 | `view`                          | `library`                                                                                                         | `reader` (`other` for any other tab type, e.g. a note tab) |
 | `library`                       | `My Library` or the group name                                                                                    | same                                                       |
-| `collection`                    | full path of the selected collection, e.g. `My Library/Classes/2026-B/RD - POGO 801`                              | the open item's **deepest** collection                     |
+| `collection`                    | full path of the selected collection, e.g. `My Library/Classes/2026-B/RD-POGO-801`                              | the open item's **deepest** collection                     |
 | `collection_key`                | that collection's key                                                                                             | same                                                       |
 | `row`                           | `collection`, `library`, `unfiled`, `duplicates`, `trash`, `search:<name>`, `publications`, `feed`, or `multiple` | `collection`, or `unfiled` if the item is in no collection |
 | `item_key`, `attachment_key`    | empty                                                                                                             | parent item and attachment keys                            |
